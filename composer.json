@@ -1,0 +1,11 @@
+{
+    "name": "andywang201212-design/aggiii",
+    "description": "PHP helper for AI Image Editor by Aggiii – edit photos from a text prompt (https://aggiii.com/ai-image-editor)",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://aggiii.com/ai-image-editor",
+    "keywords": ["ai", "image-editor", "photo-editing", "aggiii"],
+    "authors": [{"name": "AI Image Editor--Aggiii", "homepage": "https://aggiii.com/ai-image-editor"}],
+    "require": {"php": ">=7.4"},
+    "autoload": {"psr-4": {"Aggiii\\": "src/"}}
+}
